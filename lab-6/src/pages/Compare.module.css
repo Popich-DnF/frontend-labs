@@ -1,0 +1,83 @@
+.page {
+  padding-top: clamp(22px, 5vw, 50px);
+}
+
+.heading p {
+  margin-top: 7px;
+  color: var(--muted);
+}
+
+.controls,
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.controls {
+  margin-bottom: 14px;
+}
+
+.temperaturePanel {
+  margin-top: 14px;
+  padding: clamp(12px, 3vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.temperaturePanel p {
+  margin-block: 6px 11px;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.table {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .94rem;
+}
+
+.table th,
+.table td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.table thead {
+  background: var(--tint);
+}
+
+.table tbody th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.table th:first-child {
+  width: 26%;
+}
+
+@media (max-width: 640px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .table {
+    font-size: .79rem;
+  }
+
+  .table th,
+  .table td {
+    padding-inline: 3px;
+  }
+}

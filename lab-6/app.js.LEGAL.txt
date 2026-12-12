@@ -1,0 +1,85 @@
+Bundled license information:
+
+scheduler/cjs/scheduler.production.js:
+  /**
+   * @license React
+   * scheduler.production.js
+   *
+   * Copyright (c) Meta Platforms, Inc. and affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   */
+
+react/cjs/react.production.js:
+  /**
+   * @license React
+   * react.production.js
+   *
+   * Copyright (c) Meta Platforms, Inc. and affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   */
+
+react-dom/cjs/react-dom.production.js:
+  /**
+   * @license React
+   * react-dom.production.js
+   *
+   * Copyright (c) Meta Platforms, Inc. and affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   */
+
+react-dom/cjs/react-dom-client.production.js:
+  /**
+   * @license React
+   * react-dom-client.production.js
+   *
+   * Copyright (c) Meta Platforms, Inc. and affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   */
+
+react/cjs/react-jsx-runtime.production.js:
+  /**
+   * @license React
+   * react-jsx-runtime.production.js
+   *
+   * Copyright (c) Meta Platforms, Inc. and affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   */
+
+react-router/dist/production/lib/router/url.js:
+react-router/dist/production/lib/router/history.js:
+react-router/dist/production/lib/router/navigation.js:
+react-router/dist/production/lib/router/utils.js:
+react-router/dist/production/lib/router/router.js:
+react-router/dist/production/lib/context.js:
+react-router/dist/production/lib/errors.js:
+react-router/dist/production/lib/hooks.js:
+react-router/dist/production/lib/dom/ssr/invariant.js:
+react-router/dist/production/lib/dom/ssr/markup.js:
+react-router/dist/production/lib/dom/ssr/single-fetch.js:
+react-router/dist/production/lib/dom/ssr/routeModules.js:
+react-router/dist/production/lib/dom/ssr/links.js:
+react-router/dist/production/lib/dom/ssr/components.js:
+react-router/dist/production/lib/components.js:
+react-router/dist/production/lib/dom/dom.js:
+react-router/dist/production/lib/dom/lib.js:
+react-router/dist/production/index.js:
+  /**
+   * react-router v8.5.4
+   *
+   * Copyright (c) Remix Software Inc.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE.md file in the root directory of this source tree.
+   *
+   * @license MIT
+   */

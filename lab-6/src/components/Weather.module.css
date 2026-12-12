@@ -1,0 +1,212 @@
+.field {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  font-size: .85rem;
+  font-weight: 800;
+}
+
+.field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid #aebfce;
+  border-radius: 9px;
+  background: var(--surface);
+  font-size: .94rem;
+}
+
+.status {
+  padding: clamp(17px, 4vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.status p:first-child {
+  font-weight: 800;
+}
+
+.status .hint {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+.status button {
+  margin-top: 13px;
+}
+
+.current {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 19rem);
+  align-items: end;
+  gap: 16px 24px;
+  min-width: 0;
+  min-height: 264px;
+  padding: clamp(17px, 4vw, 36px);
+  border: 1px solid #2c5875;
+  border-radius: var(--radius);
+  background: radial-gradient(ellipse at top right, #417fa4, #183851 58%, #173248 88%);
+  color: #fff;
+}
+
+.compact {
+  grid-template-columns: 1fr;
+  min-height: 0;
+  padding: clamp(15px, 3vw, 26px);
+}
+
+.reading {
+  min-width: 0;
+}
+
+.observed {
+  display: block;
+  margin-bottom: 5px;
+  color: #d3e7f7;
+  font-size: .85rem;
+}
+
+.current h2 {
+  font-size: clamp(1.45rem, 4.5vw, 2.45rem);
+  overflow-wrap: anywhere;
+}
+
+.temperature {
+  margin-block: 3px 7px;
+  font-size: clamp(3.4rem, 8vw, 5.4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.075em;
+}
+
+.compact .temperature {
+  font-size: clamp(2.8rem, 6vw, 4.2rem);
+}
+
+.condition {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 800;
+}
+
+.condition span,
+.dayCondition span {
+  font-family: system-ui, sans-serif;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  width: 100%;
+  max-width: 330px;
+}
+
+.metrics > div {
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #67869d;
+  border-radius: 8px;
+  background: #21445d;
+}
+
+.metrics dt {
+  color: #d5e8f7;
+  font-size: .72rem;
+}
+
+.metrics dd {
+  margin-top: 3px;
+  font-size: .9rem;
+  font-weight: 800;
+}
+
+.daily {
+  padding: clamp(15px, 3vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.daily h2 {
+  margin-bottom: 12px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.day {
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f7fafd;
+}
+
+.day time,
+.precipitation {
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.dayCondition {
+  margin-block: 4px;
+  font-size: .89rem;
+}
+
+.dayRange {
+  margin-bottom: 3px;
+}
+
+.range {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.low {
+  color: var(--muted);
+}
+
+@media (max-width: 730px) {
+  .current {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .days {
+    grid-template-columns: 1fr;
+  }
+
+  .day {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 5px;
+  }
+
+  .dayCondition {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+  }
+
+  .dayRange {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    text-align: right;
+  }
+
+  .precipitation {
+    grid-column: 2;
+    grid-row: 2;
+    text-align: right;
+  }
+}

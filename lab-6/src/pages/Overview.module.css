@@ -1,0 +1,136 @@
+.hero {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: clamp(390px, 37vw, 470px);
+  margin-top: clamp(16px, 4vw, 36px);
+  overflow: hidden;
+  border-radius: var(--radius);
+  isolation: isolate;
+  background: #21344b;
+  color: #fff;
+}
+
+.hero::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(95deg, #112339ed 0%, #142b42bb 50%, #14345016 100%);
+  content: "";
+}
+
+.heroImage {
+  position: absolute;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 56%;
+}
+
+.heroContent {
+  max-width: 670px;
+  padding: clamp(22px, 6vw, 65px);
+}
+
+.heroContent h1 {
+  font-size: clamp(2.35rem, 6vw, 4.35rem);
+}
+
+.heroContent p {
+  max-width: 38ch;
+  margin-block: 14px 22px;
+  color: #e0edff;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+
+.heroLink {
+  padding-block: 8px;
+  font-size: .9rem;
+  font-weight: 800;
+}
+
+.heroLink:focus-visible {
+  outline-color: #f0f7ff;
+}
+
+.catalog {
+  margin-top: clamp(28px, 5vw, 46px);
+}
+
+.cities {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+  padding: 0;
+  list-style: none;
+}
+
+.cityLink {
+  display: flex;
+  justify-content: space-between;
+  gap: 7px;
+  min-height: 97px;
+  height: 100%;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  text-decoration: none;
+}
+
+.cityLink:hover {
+  border-color: var(--accent);
+}
+
+.cityLink h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.cityLink p {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: .84rem;
+}
+
+.cityLink > span {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+@media (max-width: 790px) {
+  .cities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 460px) {
+  .hero {
+    min-height: 365px;
+  }
+
+  .hero::after {
+    background: linear-gradient(90deg, #112339e8 0%, #11233999 100%);
+  }
+
+  .heroImage {
+    object-position: 65% center;
+  }
+
+  .cities {
+    grid-template-columns: 1fr;
+  }
+
+  .cityLink {
+    min-height: 71px;
+  }
+}
