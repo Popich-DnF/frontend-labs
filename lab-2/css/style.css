@@ -1,0 +1,335 @@
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/cormorant-garamond.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #f8f5ee;
+  --ink: #23382e;
+  --muted: #4e5d51;
+  --wood: #894526;
+  --green: #233c31;
+  --sage: #e9ede2;
+  --line: #d3dbce;
+  --white: #fffdf6;
+  --display: "Cormorant Garamond", Georgia, serif;
+  --gutter: clamp(18px, 5vw, 54px);
+  --spacing: clamp(42px, 7vw, 90px);
+}
+
+.page {
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.65 Manrope, system-ui, sans-serif;
+}
+
+.container {
+  width: min(1120px, calc(100% - var(--gutter) * 2));
+  margin-inline: auto;
+}
+
+.header {
+  border-bottom: 1px solid var(--line);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 30px;
+  padding-block: 14px;
+}
+
+.logo {
+  color: var(--ink);
+  font: 700 2.35rem/1 var(--display);
+  text-decoration: none;
+}
+
+.logo__dot {
+  color: var(--wood);
+}
+
+.menu__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px clamp(14px, 3vw, 34px);
+  list-style: none;
+}
+
+.menu__link {
+  display: inline-block;
+  padding-block: 4px;
+  font-size: .92rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menu__link:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.page :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.hero {
+  padding-block: var(--spacing);
+}
+
+.hero__inner,
+.care__inner,
+.faq__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(28px, 6vw, 86px);
+}
+
+.eyebrow {
+  color: var(--wood);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.hero__title {
+  margin-block: 12px 18px;
+  font: 700 clamp(3.2rem, 6.7vw, 6.1rem)/.91 var(--display);
+  letter-spacing: -.035em;
+}
+
+.hero__text {
+  max-width: 35ch;
+  margin-bottom: 24px;
+  color: var(--muted);
+}
+
+.hero__image,
+.care__image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.hero__image {
+  aspect-ratio: 4 / 3;
+  border-radius: 90px 4px 4px;
+}
+
+.button {
+  display: inline-flex;
+  gap: .9em;
+  align-items: center;
+  padding: 11px 16px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: var(--green);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #335548;
+}
+
+.button:focus-visible {
+  outline-color: var(--green);
+}
+
+.button--light {
+  background: var(--white);
+  color: var(--green);
+}
+
+.button--light:hover {
+  background: var(--sage);
+}
+
+.button--light:focus-visible {
+  outline-color: var(--white);
+}
+
+.catalog,
+.care,
+.consultation,
+.faq,
+.contacts {
+  padding-block: var(--spacing);
+}
+
+.catalog {
+  border-block: 1px solid var(--line);
+  background: var(--sage);
+}
+
+.section-heading__title {
+  font: 700 clamp(2.4rem, 4.8vw, 4.45rem)/1 var(--display);
+  letter-spacing: -.025em;
+}
+
+.section-heading__text {
+  max-width: 55ch;
+  margin-top: 8px;
+}
+
+.catalog__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+  list-style: none;
+}
+
+.plant-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(18px, 2.5vw, 29px);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--white);
+}
+
+.plant-card__label {
+  color: var(--wood);
+  font-size: .82rem;
+  font-weight: 800;
+}
+
+.plant-card__title {
+  margin-block: 8px;
+  font: 700 clamp(1.95rem, 3.1vw, 3rem)/1 var(--display);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.plant-card__text {
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+
+.plant-card__price {
+  margin-top: auto;
+  font-weight: 800;
+}
+
+.care__image {
+  max-height: 410px;
+  aspect-ratio: 5 / 4;
+  border-radius: 4px 70px 4px 4px;
+}
+
+.care__list {
+  margin-top: 22px;
+  padding-left: 1.4em;
+}
+
+.care__item {
+  padding-left: .25em;
+}
+
+.care__item + .care__item {
+  margin-top: 12px;
+}
+
+.care__item::marker {
+  color: var(--wood);
+  font-weight: 800;
+}
+
+.consultation {
+  background: var(--green);
+  color: var(--white);
+}
+
+.consultation__inner,
+.contacts__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 40px;
+}
+
+.faq__inner {
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: start;
+}
+
+.faq__list {
+  border-top: 1px solid var(--line);
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq__question {
+  padding-block: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.faq__question::marker {
+  color: var(--wood);
+}
+
+.faq__answer {
+  padding: 0 0 16px 1em;
+  color: var(--muted);
+}
+
+.faq__link,
+.contacts__link {
+  text-underline-offset: .2em;
+}
+
+.contacts {
+  border-top: 1px solid var(--line);
+  background: var(--sage);
+}
+
+.contacts__links {
+  display: grid;
+  gap: 6px;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .hero__inner,
+  .catalog__list,
+  .care__inner,
+  .faq__inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero__image {
+    border-top-left-radius: 56px;
+  }
+}
+
+@media (max-width: 570px) {
+  .header__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu__link {
+    font-size: .84rem;
+  }
+}

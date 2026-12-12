@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Листва — учебный сайт студии комнатных растений.">
+  <title>Листва — студия комнатных растений</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="Листва, на главную">Листва<span class="logo__dot">.</span></a>
+      <nav class="menu" aria-label="Основная навигация">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="#catalog">Растения</a></li>
+          <li><a class="menu__link" href="#care">Уход</a></li>
+          <li><a class="menu__link" href="#consultation">Консультация</a></li>
+          <li><a class="menu__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="home-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Студия комнатных растений</p>
+          <h1 class="hero__title" id="home-title">Растения для<br>вашего дома</h1>
+          <p class="hero__text">Подберите зелень под освещение и ритм жизни. Начните с трёх растений, за которыми легко ухаживать.</p>
+          <a class="button" href="#catalog">Смотреть растения <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero__figure">
+          <img class="hero__image" src="img/studio.jpg" width="1320" height="990"
+            alt="Монстера в терракотовом горшке у солнечного окна">
+        </figure>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="catalog-title">С чего начать</h2>
+          <p class="section-heading__text">Три растения для комнат с разным освещением.</p>
+        </div>
+        <ul class="catalog__list">
+          <li class="plant-card">
+            <span class="plant-card__label">Рассеянный свет</span>
+            <h3 class="plant-card__title">Монстера</h3>
+            <p class="plant-card__text">Крупные резные листья. Понадобится свободное место рядом с окном.</p>
+            <p class="plant-card__price">от 1 900 ₽</p>
+          </li>
+          <li class="plant-card">
+            <span class="plant-card__label">Полутень</span>
+            <h3 class="plant-card__title">Замиокулькас</h3>
+            <p class="plant-card__text">Подходит для комнаты с умеренным светом и спокойно переносит редкий полив.</p>
+            <p class="plant-card__price">от 1 600 ₽</p>
+          </li>
+          <li class="plant-card">
+            <span class="plant-card__label">Редкий полив</span>
+            <h3 class="plant-card__title">Сансевиерия</h3>
+            <p class="plant-card__text">Узкие вертикальные листья занимают мало места на столе или подоконнике.</p>
+            <p class="plant-card__price">от 1 200 ₽</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="care" id="care" aria-labelledby="care-title">
+      <div class="container care__inner">
+        <img class="care__image" src="img/care.jpg" width="960" height="1200"
+          alt="Сансевиерия, лейка и ёмкость с грунтом на деревянном столе">
+        <div class="care__content">
+          <h2 class="section-heading__title" id="care-title">Первые дни дома</h2>
+          <ol class="care__list">
+            <li class="care__item"><strong>Выберите место.</strong> Проверьте, сколько света получает растение, и держите его подальше от батареи.</li>
+            <li class="care__item"><strong>Проверьте почву.</strong> Перед поливом убедитесь, что она успела подсохнуть.</li>
+            <li class="care__item"><strong>Дайте время.</strong> Подождите, пока растение привыкнет к новому месту, прежде чем пересаживать.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="consultation" id="consultation" aria-labelledby="consultation-title">
+      <div class="container consultation__inner">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="consultation-title">Подбор растений</h2>
+          <p class="section-heading__text">Расскажите, куда выходят окна и сколько места у вас есть. По этим данным проще подобрать растение и горшок.</p>
+        </div>
+        <a class="button button--light" href="#contacts">Перейти к контактам <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__inner">
+        <h2 class="section-heading__title" id="faq-title">Частые вопросы</h2>
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary class="faq__question">Как подобрать растение для комнаты с небольшим окном?</summary>
+            <p class="faq__answer">Рассмотрите замиокулькас или сансевиерию. Даже теневыносливому растению нужен дневной свет, поэтому выберите место ближе к окну.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Нужно ли сразу менять горшок?</summary>
+            <p class="faq__answer">Если горшок цел и у него есть дренажные отверстия, можно сначала дать растению освоиться на новом месте.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Где почитать об уходе подробнее?</summary>
+            <p class="faq__answer">У Королевского садоводческого общества есть <a class="faq__link" href="https://www.rhs.org.uk/plants/types/houseplants" hreflang="en">справочник о комнатных растениях</a> на английском языке.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts__inner">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="contacts-title">Контакты</h2>
+          <p class="section-heading__text">Телефон и почта приведены для учебного примера.</p>
+        </div>
+        <address class="contacts__links">
+          <a class="contacts__link" href="mailto:hello@listva.example">hello@listva.example</a>
+          <a class="contacts__link" href="tel:+70000000000">+7 (000) 000-00-00</a>
+        </address>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
