@@ -1,0 +1,441 @@
+@font-face {
+  font-family: Manrope;
+  src: url("assets/manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --background: #101423;
+  --surface: #171d30;
+  --text: #f5f7ff;
+  --muted: #bcc6e4;
+  --line: #35415e;
+  --accent: #a7b9ff;
+  --radius: 18px;
+  --space: clamp(16px, 3vw, 24px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 400 1rem/1.45 Manrope, system-ui, sans-serif;
+}
+
+p,
+h1,
+h2,
+dl,
+dd,
+ul {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: .22em;
+}
+
+button,
+select {
+  color: inherit;
+  font: inherit;
+}
+
+button:not(:disabled),
+select {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .6;
+}
+
+:focus-visible {
+  outline: 2px solid #d2dbff;
+  outline-offset: 3px;
+}
+
+.shell {
+  width: min(1110px, calc(100% - clamp(28px, 7vw, 88px)));
+  margin-inline: auto;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 20px;
+  padding-block: 20px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.26rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand__icon {
+  display: grid;
+  place-items: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border: 1px solid #6379bc;
+  border-radius: 11px;
+  background: #252f55;
+  color: #d5ddff;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.controls,
+.city-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.city-picker__label {
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.city-picker select,
+.refresh,
+.retry {
+  min-height: 42px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+}
+
+.city-picker select {
+  max-width: 100%;
+}
+
+.refresh {
+  width: 42px;
+  padding: 0;
+  font-size: 1.45rem;
+  line-height: 1;
+}
+
+.refresh:hover:not(:disabled),
+.retry:hover {
+  background: #263150;
+}
+
+.notification {
+  min-height: 230px;
+  padding: 36px var(--space);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.notification h1 {
+  margin-bottom: 10px;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.notification p {
+  color: var(--muted);
+}
+
+.retry {
+  margin-top: 18px;
+}
+
+.current {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 19rem);
+  align-items: end;
+  gap: 24px;
+  min-height: 326px;
+  padding: clamp(22px, 5vw, 46px);
+  border: 1px solid #4b5977;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(95deg, rgb(11 17 37 / 94%) 0%, rgb(17 25 51 / 70%) 49%, rgb(23 36 69 / 24%) 100%),
+    #252e50 url("assets/winter-river.jpg") center 57% / cover;
+}
+
+.current__time {
+  margin-bottom: .45rem;
+  color: #d5dfff;
+  font-size: .88rem;
+}
+
+.current h1 {
+  font-size: clamp(1.8rem, 4.8vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+}
+
+.current__temperature {
+  margin-block: .2rem .1rem;
+  font-size: clamp(4.35rem, 10vw, 7rem);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -.09em;
+  font-variant-numeric: tabular-nums;
+}
+
+.current__condition {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+}
+
+.condition-icon {
+  color: #d7e2ff;
+  font: 1.5rem/1 system-ui, sans-serif;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.metric {
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #8293c0;
+  border-radius: 10px;
+  background: #1b2543;
+}
+
+.metric dt {
+  color: #cad5f4;
+  font-size: .75rem;
+}
+
+.metric dd {
+  margin-top: 2px;
+  font-size: .95rem;
+  font-weight: 800;
+}
+
+.panel {
+  margin-top: 16px;
+  padding: var(--space);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.panel h2 {
+  margin-bottom: 14px;
+  font-size: clamp(1.25rem, 3vw, 1.55rem);
+  letter-spacing: -.035em;
+}
+
+.hours {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: clamp(5px, 2vw, 18px);
+  padding: 0;
+  list-style: none;
+}
+
+.hour {
+  display: grid;
+  grid-template-rows: auto 76px auto;
+  justify-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.hour__temperature {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.hour__bar-track {
+  display: flex;
+  align-items: end;
+  width: min(100%, 56px);
+  overflow: hidden;
+  border-radius: 7px;
+  background: #222b45;
+}
+
+.hour__bar {
+  width: 100%;
+  height: var(--height, 0%);
+  border-radius: inherit;
+  background: linear-gradient(180deg, #afc0ff, #667bd1);
+}
+
+.hour__time {
+  font-size: .79rem;
+  white-space: nowrap;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.day {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #1d253e;
+}
+
+.day__name {
+  color: var(--muted);
+  font-size: .83rem;
+}
+
+.day__weather {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-block: 6px 3px;
+  font-size: .88rem;
+}
+
+.day__range {
+  margin-block: 6px 2px;
+  font-size: 1.12rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.day__minimum {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.day__precipitation {
+  color: var(--muted);
+  font-size: .78rem;
+}
+
+.footer {
+  padding-block: 20px 26px;
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.noscript {
+  padding: 1rem;
+  text-align: center;
+}
+
+@media (max-width: 710px) {
+  .current {
+    grid-template-columns: 1fr;
+    background-position: center, 64% center;
+  }
+
+  .metrics {
+    max-width: 22rem;
+  }
+
+  .days {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .day {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 10px;
+  }
+
+  .day__weather {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+  }
+
+  .day__range {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    text-align: right;
+  }
+
+  .day__precipitation {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+    text-align: right;
+  }
+}
+
+@media (max-width: 410px) {
+  .header {
+    padding-block: 14px;
+  }
+
+  .controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .city-picker {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .city-picker select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .current {
+    padding: 18px;
+  }
+
+  .metric {
+    padding: 8px 6px;
+  }
+
+  .hour__temperature {
+    font-size: .85rem;
+  }
+
+  .hour__time {
+    font-size: .66rem;
+  }
+}

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Листва — каталог и уход за растениями</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#about">Листва<span>.</span></a>
+      <nav aria-label="Разделы страницы">
+        <ul class="navigation">
+          <li><a href="#about">О студии</a></li>
+          <li><a href="#plants">Растения</a></li>
+          <li><a href="#care">Советы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" id="about">
+      <div class="hero-copy">
+        <p class="section-label">Студия комнатных растений</p>
+        <h1>Больше зелени<br>дома</h1>
+        <p class="intro">Помогаем выбрать растение под ваш интерьер и объясняем, как за ним ухаживать.</p>
+        <a class="button" href="#plants">Выбрать растение <span aria-hidden="true">↓</span></a>
+      </div>
+      <img class="hero-image" src="assets/plants.jpg" width="1320" height="990"
+        alt="Монстера в терракотовом горшке на подставке и эпипремнум рядом">
+    </section>
+
+    <section class="plants" id="plants" aria-labelledby="plants-title">
+      <div class="container">
+        <h2 id="plants-title">Что поставить на подоконник</h2>
+        <p class="section-intro">Подберите растение по освещению и сравните условия ухода.</p>
+
+        <form class="plant-form" id="plant-form" aria-labelledby="form-title" novalidate>
+          <h3 id="form-title">Добавить растение</h3>
+          <div class="form-fields">
+            <div class="field">
+              <label for="plant-name">Растение</label>
+              <input id="plant-name" name="name" required maxlength="80" aria-describedby="plant-name-error">
+              <span class="field-error" id="plant-name-error"></span>
+            </div>
+            <div class="field">
+              <label for="plant-light">Свет</label>
+              <input id="plant-light" name="light" required maxlength="80" aria-describedby="plant-light-error">
+              <span class="field-error" id="plant-light-error"></span>
+            </div>
+            <div class="field">
+              <label for="plant-water">Полив</label>
+              <input id="plant-water" name="water" required maxlength="80" aria-describedby="plant-water-error">
+              <span class="field-error" id="plant-water-error"></span>
+            </div>
+            <div class="field">
+              <label for="plant-size">Размер</label>
+              <input id="plant-size" name="size" required maxlength="40" aria-describedby="plant-size-error">
+              <span class="field-error" id="plant-size-error"></span>
+            </div>
+            <div class="field field-email">
+              <label for="plant-email">Email для вопросов</label>
+              <input id="plant-email" name="email" type="email" required maxlength="254"
+                placeholder="name@example.com" aria-describedby="plant-email-error">
+              <span class="field-error" id="plant-email-error"></span>
+            </div>
+          </div>
+          <button class="button" type="submit">Добавить</button>
+          <p class="form-feedback" id="table-status" role="status"></p>
+        </form>
+
+        <p class="table-scroll-note">Листайте таблицу вправо, чтобы увидеть email и кнопки удаления.</p>
+        <div class="table-region" role="region" aria-label="Таблица растений" tabindex="0">
+          <table id="plant-table">
+            <caption>Условия ухода за комнатными растениями</caption>
+            <thead>
+              <tr>
+                <th scope="col">Растение</th>
+                <th scope="col">Свет</th>
+                <th scope="col">Полив</th>
+                <th scope="col">Размер</th>
+                <th scope="col">Email для вопросов</th>
+                <th scope="col">Действие</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Монстера</th>
+                <td>Рассеянный</td><td>По мере подсыхания</td><td>Крупное</td>
+                <td>monstera@listva.example</td><td></td>
+              </tr>
+              <tr>
+                <th scope="row">Замиокулькас</th>
+                <td>Полутень</td><td>Редкий</td><td>Среднее</td>
+                <td>zz@listva.example</td><td></td>
+              </tr>
+              <tr>
+                <th scope="row">Сансевиерия</th>
+                <td>Рассеянный</td><td>Редкий</td><td>Среднее</td>
+                <td>care@listva.example</td><td></td>
+              </tr>
+              <tr>
+                <th scope="row">Эпипремнум</th>
+                <td>Рассеянный</td><td>По мере подсыхания</td><td>Ампельное</td>
+                <td>epipremnum@listva.example</td><td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Исходные email приведены для примера.</p>
+      </div>
+    </section>
+
+    <section class="slider-section" id="care" aria-labelledby="care-title">
+      <div class="container">
+        <h2 id="care-title">Советы по уходу</h2>
+        <div class="slider" id="care-slider" role="group" aria-roledescription="карусель" aria-label="Советы по уходу">
+          <div class="slides" id="care-slides">
+            <article class="slide">
+              <h3>Выберите светлое место</h3>
+              <p>Поставьте монстеру рядом с окном, где листья защищены от прямого полуденного солнца.</p>
+            </article>
+            <article class="slide" hidden>
+              <h3>Проверьте грунт перед поливом</h3>
+              <p>Дайте верхнему слою почвы подсохнуть и обязательно слейте лишнюю воду из поддона.</p>
+            </article>
+            <article class="slide" hidden>
+              <h3>Подождите с пересадкой</h3>
+              <p>После покупки дайте растению привыкнуть к новому месту, прежде чем менять горшок.</p>
+            </article>
+            <article class="slide" hidden>
+              <h3>Защитите от сквозняка</h3>
+              <p>Держите горшки подальше от батареи и холодного воздуха из открытого окна.</p>
+            </article>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-button" type="button" id="slide-prev" aria-controls="care-slides">
+              <span aria-hidden="true">‹</span> Назад
+            </button>
+            <p class="slide-position" id="slide-position" aria-live="off">1 из 4</p>
+            <button class="slider-button" type="button" id="slide-next" aria-controls="care-slides">
+              Вперёд <span aria-hidden="true">›</span>
+            </button>
+          </div>
+          <button class="pause-button" type="button" id="slide-pause">Пауза</button>
+          <p class="visually-hidden" id="slide-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts-inner">
+        <div>
+          <h2 id="contacts-title">Контакты</h2>
+          <p>Демонстрационные контакты учебной студии.</p>
+        </div>
+        <address>
+          <a href="mailto:hello@listva.example">hello@listva.example</a>
+          <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+          <a href="https://www.rhs.org.uk/plants/types/houseplants" hreflang="en">Справочник RHS на английском <span aria-hidden="true">↗</span></a>
+        </address>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
